@@ -1,0 +1,15 @@
+{
+  "command": [
+    "{bash}",
+    "compare.sh"
+  ],
+  "sample": [
+    "previous.tsv",
+    "current.tsv"
+  ],
+  "invalid": [
+    "invalid.tsv",
+    "current.tsv"
+  ],
+  "expected": "Status\tPrevious path\tCurrent path\nadded\t\tquotes/quote.txt\nadded\t\tstart.txt\nchanged\tnotes/draft.txt\tnotes/draft.txt\nremoved\told/quote-a.txt\t\nremoved\told/quote-b.txt\t\nremoved\tretired.txt\t\nsame digest, new path\tmedia/logo.png\tassets/logo.png\nunchanged\treadme.txt\treadme.txt\n"
+}
