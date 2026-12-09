@@ -33,8 +33,8 @@ END {
 
     for (path in previous) {
         if (path in current) {
-            status = (previous[path] == current[path] ? "unchanged" : "changed")
-            print status, path, path
+            if (previous[path] != current[path]) print "changed", path, path
+            else if (!changes_only) print "unchanged", path, path
         } else {
             removed_count[previous[path]]++
             removed_path[previous[path]] = path
